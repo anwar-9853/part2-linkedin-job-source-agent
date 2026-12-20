@@ -1,0 +1,21 @@
+input,company_name,company_website,job_list_url,ats,method,confidence,jobs_found,ok,error,elapsed_s
+https://www.linkedin.com/jobs/view/4461788736/,Plaid,https://plaid.com,https://jobs.ashbyhq.com/plaid,ashby,crawl,high,134,True,,21.5
+https://www.linkedin.com/jobs/view/4494078416/,"HELIX Environmental Planning, Inc.",http://www.helixepi.com,https://www.helixepi.com/careers/current-openings/,own-site,own-site-listing,medium,41,True,,59.3
+https://www.linkedin.com/jobs/view/4455904267/,Amazon Web Services (AWS),http://aws.amazon.com,https://aws.amazon.com/careers/,own-site,own-site-listing,medium,12,True,,68.9
+https://www.linkedin.com/jobs/view/4443978248/,Candid Health,https://candidhealth.com,https://jobs.ashbyhq.com/candidhealth,ashby,crawl,high,28,True,,5.4
+https://www.linkedin.com/jobs/view/4491861445/,ClickHouse,https://www.clickhouse.com,https://jobs.ashbyhq.com/clickhouse,ashby,crawl,high,205,True,,34.0
+https://www.linkedin.com/jobs/view/4492246496/,Amazon,,,,,none,,False,No careers page found,8.5
+https://www.linkedin.com/jobs/view/4406595396/,Hopper,http://www.hopper.com,https://jobs.ashbyhq.com/hopper,ashby,crawl,high,44,True,,13.6
+https://www.linkedin.com/jobs/view/4498111142/,Evergreen,http://www.evergreensg.com,https://job-boards.greenhouse.io/evergreenservicesgroup,greenhouse,crawl,high,10,True,,5.0
+https://www.linkedin.com/jobs/view/4496808792/,Wintrust Financial Corporation,http://www.wintrust.com,https://wintrust.wd1.myworkdayjobs.com/Search,workday,crawl,high,,True,,13.4
+https://www.linkedin.com/jobs/view/4491420812/,Alza,http://www.alzapc.com,https://alzapc.com/hr-hiring-cost-calculator,,careers-page,low,,True,,36.4
+https://www.linkedin.com/jobs/view/4489354223/,CrowdStrike,http://www.crowdstrike.com,https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers,workday,crawl,high,,True,,20.3
+https://www.linkedin.com/jobs/view/4495719136/,Marvell Technology,http://www.marvell.com,,,,none,,False,No careers page found,67.0
+https://www.linkedin.com/jobs/view/4466932427/,EY,http://www.ey.com,https://careers.ey.com/ey/search/?createNewAlert=false&q=&locationsearch=&optionsFacetsDD_country=&optionsFacetsDD_customfield1=Strategy%20and%20Transactions,own-site,own-site-listing,medium,80,True,,48.8
+https://www.linkedin.com/jobs/view/4497712731/,Louis Vuitton,http://www.louisvuitton.com,,,,none,,False,No careers page found,43.2
+https://www.linkedin.com/jobs/view/4496661547/,Affirm,https://www.affirm.com/careers,https://job-boards.greenhouse.io/affirm,greenhouse,crawl,high,220,True,,20.0
+https://www.linkedin.com/jobs/view/4500282084/,NAOS (Bioderma - Institut Esthederm - Etat Pur),http://naos.com/,https://careers.naos.com/search/,own-site,own-site-listing,medium,65,True,,54.6
+https://www.linkedin.com/jobs/view/4503007867/,Serko,http://www.serko.com,https://apply.workable.com/serko-ltd/,workable,crawl,high,,True,,25.9
+https://www.linkedin.com/jobs/view/4478023102/,"Gallatin AI, Inc.",https://www.gallatin.ai,https://jobs.ashbyhq.com/gallatin,ashby,crawl,high,26,True,,2.9
+https://www.linkedin.com/jobs/view/4475537508/,Housing Connector,http://www.housingconnector.com/,https://job-boards.greenhouse.io/housingconnector,greenhouse,crawl,high,3,True,,19.3
+https://www.linkedin.com/jobs/view/4500751626/,CrowdStrike,http://www.crowdstrike.com,https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers,workday,crawl,high,,True,,9.4

@@ -1,0 +1,21 @@
+input,company_name,company_website,job_list_url,ats,method,confidence,jobs_found,ok,error,elapsed_s
+https://www.linkedin.com/jobs/view/4486062915/,SambaNova,http://www.sambanova.ai,https://job-boards.greenhouse.io/sambanovasystems,greenhouse,crawl,high,97,True,,50.5
+https://www.linkedin.com/jobs/view/4484908558/,"A10 Networks, Inc",http://www.a10networks.com,https://osv-a10networks.wd503.myworkdayjobs.com/A10CareerSite,workday,crawl,high,,True,,14.0
+https://www.linkedin.com/jobs/view/4485557655/,NetSuite,http://www.netsuite.com,,,,none,,False,No careers page found,21.1
+https://www.linkedin.com/jobs/view/4480615475/,NetSuite,http://www.netsuite.com,,,,none,,False,No careers page found,18.9
+https://www.linkedin.com/jobs/view/4476821764/,Avidex,https://www.avidex.com,,,,none,,False,No careers page found,33.6
+https://www.linkedin.com/jobs/view/4496605615/,Archer,http://meetarcher.com,https://hackajob.com/jobs,own-site,own-site-listing,medium,17,True,,20.3
+https://www.linkedin.com/jobs/view/4473029444/,Elastic,http://www.elastic.co,https://jobs.elastic.co/?size=n_5_n,own-site,own-site-listing,medium,37,True,,28.7
+https://www.linkedin.com/jobs/view/4496905264/,Darktrace,http://www.darktrace.com,https://darktrace.wd3.myworkdayjobs.com/DarktaceExternal,workday,crawl,high,,True,,10.4
+https://www.linkedin.com/jobs/view/4411894143/,Sonar,http://sonar.com,https://jobs.lever.co/sonarsource,lever,crawl,high,104,True,,44.2
+https://www.linkedin.com/jobs/view/4478023102/,"Gallatin AI, Inc.",https://www.gallatin.ai,https://jobs.ashbyhq.com/gallatin,ashby,crawl,high,26,True,,3.0
+https://www.linkedin.com/jobs/view/4433008762/,"Signature Healthcare, MA",http://www.signature-healthcare.org,https://signature-healthcare.org/careers/medical-clinical,own-site,own-site-listing,medium,7,True,,35.7
+https://www.linkedin.com/jobs/view/4502638333/,Saint Anthony Hospital,http://www.SAHChicago.org,,,,none,,False,No careers page found,42.5
+https://www.linkedin.com/jobs/view/4488430886/,Chewy,http://careers.chewy.com,https://careers.chewy.com/us/en/search-results,own-site,own-site-listing,medium,13,True,,28.8
+https://www.linkedin.com/jobs/view/4496626741/,Northwestern Medicine Central DuPage Hospital,http://cdh.org/,,,,none,,False,No careers page found,35.4
+https://www.linkedin.com/jobs/view/4433026663/,MoxiWorks,http://moxiworks.com/,https://ats.rippling.com/moxiworks-careers/jobs,rippling,crawl,high,,True,,6.8
+https://www.linkedin.com/jobs/view/4482467068/,Ahold Delhaize USA,https://www.adusa.com,,,,none,,False,No careers page found,16.0
+https://www.linkedin.com/jobs/view/4501406193/,Trossen Robotics,https://www.trossenrobotics.com/,https://www.trossenrobotics.com/careers,,careers-page,low,,True,,51.7
+https://www.linkedin.com/jobs/view/4385315200/,SentiLink,https://www.sentilink.com,https://jobs.ashbyhq.com/sentilink,ashby,crawl,high,57,True,,5.7
+https://www.linkedin.com/jobs/view/4497700665/,Gap Inc.,https://jobs.gapinc.com,https://www.gapinc.com/en-us/careers/gap-inc-talent-areas,own-site,own-site-listing,medium,21,True,,8.7
+https://www.linkedin.com/jobs/view/4434055995/,KAYAK,http://www.kayak.com,https://jobs.ashbyhq.com/kayak,ashby,crawl,high,44,True,,19.2

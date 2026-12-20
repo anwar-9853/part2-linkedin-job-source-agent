@@ -1,0 +1,31 @@
+input,company_name,company_website,job_list_url,ats,method,confidence,jobs_found,ok,error,elapsed_s
+https://www.linkedin.com/jobs/view/4441200391/,Cerebras,http://www.cerebras.ai,https://jobs.ashbyhq.com/cerebras,ashby,crawl,high,113,True,,16.4
+https://www.linkedin.com/jobs/view/4483155847/,ICON,http://www.iconbuild.com,https://job-boards.greenhouse.io/iconcareers,greenhouse,crawl,high,55,True,,24.2
+https://www.linkedin.com/jobs/view/4492713781/,Amplitude,https://amplitude.com,https://jobs.ashbyhq.com/amplitude,ashby,crawl,high,51,True,,19.3
+https://www.linkedin.com/jobs/view/4471172353/,Binti,https://binti.com,https://jobs.ashbyhq.com/binti,ashby,crawl,high,12,True,,3.6
+https://www.linkedin.com/jobs/view/4499620931/,Schneider Electric,https://www.se.com/,https://www.se.com/ww/en/about-us/careers/overview/,,careers-page,low,,True,,53.1
+https://www.linkedin.com/jobs/view/4503046449/,DaVita Kidney Care,https://www.davita.com,https://davita.wd1.myworkdayjobs.com/DKC_External,workday,crawl,high,,True,,32.3
+https://www.linkedin.com/jobs/view/4490379952/,Coderio,https://www.coderio.com/,https://jobs.lever.co/coderio,lever,crawl,high,44,True,,17.5
+https://www.linkedin.com/jobs/view/4494029410/,Enverus,https://www.enverus.com/,https://jobs.jobvite.com/drillinginfo/jobs,jobvite,crawl,high,,True,,40.6
+https://www.linkedin.com/jobs/view/4494390973/,Illumio,http://www.illumio.com,https://jobs.ashbyhq.com/illumio,ashby,crawl,high,91,True,,31.0
+https://www.linkedin.com/jobs/view/4476442324/,Cloudflare,https://www.cloudflare.com,https://job-boards.greenhouse.io/cloudflare,greenhouse,crawl,high,553,True,,6.7
+https://www.linkedin.com/jobs/view/4455894531/,Deel,https://www.deel.com/,https://www.deel.com/careers/,,careers-page,low,,True,,39.3
+https://www.linkedin.com/jobs/view/4502723939/,Amazon,https://www.aboutamazon.com/amazon-ergo,https://atoz.amazon/en-us/jobs/,own-site,branded-domain+own-site-listing,medium,52,True,,54.1
+https://www.linkedin.com/jobs/view/4501592102/,Brigham and Women's Hospital,https://www.massgeneralbrigham.org/en/about/brigham-and-womens-hospital,https://massgeneralbrigham.wd1.myworkdayjobs.com/MGBExternal,workday,crawl,high,,True,,11.4
+https://www.linkedin.com/jobs/view/4443897211/,"Burns Engineering, Inc.",https://www.burns-group.com,https://job-boards.greenhouse.io/burnsengineeringinc,greenhouse,crawl,high,35,True,,16.3
+https://www.linkedin.com/jobs/view/4496636164/,ClosedWon Talent,https://www.closedwontalent.com/,https://www.closedwontalent.com/control-your-career-book,,careers-page,low,,True,,48.7
+https://www.linkedin.com/jobs/view/4475709742/,Crawford Thomas Recruiting,http://www.crawfordthomas.com,,,,none,,False,timeout,150.0
+https://www.linkedin.com/jobs/view/4416731151/,"CPS, Inc.",http://www.cps4jobs.com,,,,none,,False,timeout,150.0
+https://www.linkedin.com/jobs/view/4490431334/,SentiLink,https://www.sentilink.com,https://jobs.ashbyhq.com/sentilink,ashby,crawl,high,56,True,,7.5
+https://www.linkedin.com/jobs/view/4497761751/,CommonSpirit Health,http://www.commonspirit.careers,https://www.commonspirit.careers/search-jobs,own-site,own-site-listing,medium,47,True,,63.1
+https://www.linkedin.com/jobs/view/4471106260/,Raising Cane's Chicken Fingers,http://www.RaisingCanes.com,https://jobs.smartrecruiters.com/RaisingCanes,smartrecruiters,crawl,high,624,True,,39.2
+https://www.linkedin.com/jobs/view/4496803873/,N-able,http://www.n-able.com,https://careers.n-able.com/jobs,own-site,own-site-listing,medium,35,True,,60.6
+https://www.linkedin.com/jobs/view/4499262802/,IFS,https://www.ifs.com/,https://jobs.smartrecruiters.com/IFS1,smartrecruiters,crawl,high,240,True,,5.1
+https://www.linkedin.com/jobs/view/4503431126/,Stanford University,https://www.stanford.edu/,https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/stanford/requisitions,oracle,crawl,high,,True,,13.4
+https://www.linkedin.com/jobs/view/4502133457/,J&T,http://www.j-trec.com,,,,none,,False,No careers page found,39.2
+https://www.linkedin.com/jobs/view/4500087027/,Flextron Circuit Assembly,https://www.flextronassembly.com/,https://flextronassembly.com/careers/,,careers-page,low,,True,,66.8
+https://www.linkedin.com/jobs/view/4463343326/,VIA,http://www.solvewithvia.com,https://job-boards.greenhouse.io/via99,greenhouse,crawl,high,14,True,,11.5
+https://www.linkedin.com/jobs/view/4430868278/,SlashMobility,http://www.slashmobility.com,,,,none,,False,No careers page found,18.5
+https://www.linkedin.com/jobs/view/4500533044/,Epsilon,https://www.epsilon.com,https://www.epsilon.com/us/careers,,careers-page,low,,True,,79.0
+https://www.linkedin.com/jobs/view/4480629221/,DRA Global,http://www.draglobal.com,https://www.draglobal.com/careers/,own-site,own-site-listing,medium,12,True,,31.8
+https://www.linkedin.com/jobs/view/4489867369/,Contentful,https://www.contentful.com/,https://job-boards.greenhouse.io/contentful,greenhouse,crawl,high,45,True,,5.5

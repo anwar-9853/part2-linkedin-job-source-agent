@@ -1,0 +1,21 @@
+input,company_name,company_website,job_list_url,ats,method,confidence,jobs_found,ok,error,elapsed_s
+https://www.linkedin.com/jobs/view/4461697844/,EPAM Systems,http://www.epam.com,,,,none,,False,timeout,150.0
+https://www.linkedin.com/jobs/view/4343484578/,SentiLink,https://www.sentilink.com,https://jobs.ashbyhq.com/sentilink,ashby,crawl,high,57,True,,14.8
+https://www.linkedin.com/jobs/view/4496456163/,Wintrust Financial Corporation,http://www.wintrust.com,https://wintrust.wd1.myworkdayjobs.com/Search,workday,crawl,high,,True,,70.0
+https://www.linkedin.com/jobs/view/4309206886/,Databricks,https://databricks.com,,,,none,,False,timeout,150.1
+https://www.linkedin.com/jobs/view/4472071293/,UniFirst Corporation,https://unifirst.com,https://unifirst.taleo.net/careersection/iam/jobsearch.ftl,taleo,crawl,high,,True,,61.5
+https://www.linkedin.com/jobs/view/4385317139/,SentiLink,https://www.sentilink.com,https://jobs.ashbyhq.com/sentilink,ashby,crawl,high,57,True,,68.6
+https://www.linkedin.com/jobs/view/4456784304/,Akamai Technologies,https://www.akamai.com,,,,none,,False,No careers page found,73.9
+https://www.linkedin.com/jobs/view/4491025477/,LG Electronics North America,https://www.lg.com/us,https://careers.lg.com/,,careers-page,low,,True,,58.8
+https://www.linkedin.com/jobs/view/4501501109/,Hibu,https://hibu.com,https://careers.hibu.com/us/en/search-results,own-site,own-site-listing,medium,35,True,,26.8
+https://www.linkedin.com/jobs/view/4499899439/,Iron Mountain,http://www.ironmountain.com,https://ironmountain.jobs/job-category/data-center-jobs/jobs/,own-site,own-site-listing,medium,97,True,,40.7
+https://www.linkedin.com/jobs/view/4499459311/,Lennar Title,https://www.lennartitle.com/,,,,none,,False,No careers page found,83.3
+https://www.linkedin.com/jobs/view/4460939526/,Haemonetics,http://www.haemonetics.com,https://haemonetics.wd5.myworkdayjobs.com/HAE,workday,crawl,high,,True,,7.0
+https://www.linkedin.com/jobs/view/4498876406/,Lynden,https://www.lynden.com,https://www.lynden.com/careers/,,careers-page,low,,True,,79.8
+https://www.linkedin.com/jobs/view/4487307557/,Babel,https://www.babelgroup.com/,https://babelgroup.wd103.myworkdayjobs.com/es,workday,crawl,high,,True,,9.6
+https://www.linkedin.com/jobs/view/4497523630/,Google,https://goo.gle/3DLEokh,https://www.google.com/about/careers/applications/,own-site,own-site-listing,medium,12,True,,34.1
+https://www.linkedin.com/jobs/view/4498840472/,Telecare Corporation,http://www.telecarecorp.com,https://recruiting2.ultipro.com/TEL1006/JobBoard/2fcbb6f4-e717-17cb-9327-3dd87a55b08d/,ukg,crawl,high,,True,,11.3
+https://www.linkedin.com/jobs/view/4496844971/,Old Colony Elder Services (OCES),http://www.ocesma.org,https://ocesma.isolvedhire.com/jobs/,isolvedhire,crawl,high,,True,,7.7
+https://www.linkedin.com/jobs/view/4501039815/,Upfluence,http://upfluence.com,https://20210622225953_gzcqqm2mip0nmi2b.applytojob.com/,own-site,own-site-listing,medium,20,True,,78.2
+https://www.linkedin.com/jobs/view/4498359013/,Brooks Automation,http://www.brooks.com,https://brooksauto.wd1.myworkdayjobs.com/Brooks_External_Site,workday,crawl,high,,True,,10.5
+https://www.linkedin.com/jobs/view/4455902076/,Amazon Web Services (AWS),http://aws.amazon.com,https://atoz.amazon/en-us/jobs/teams/amazon-web-services,own-site,own-site-listing,medium,38,True,,12.8

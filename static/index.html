@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Job Source Agent - LinkedIn to company job board</title>
+<style>
+  :root {
+    --bg: #f7f7f5; --card: #ffffff; --ink: #1d1f23; --muted: #6b7079; --line: #e4e4e0;
+    --accent: #2f5bea; --ok: #1f8a4c; --warn: #b7791f; --bad: #c0392b; --chip: #eef1fb;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
+         background: var(--bg); color: var(--ink); }
+  header { padding: 28px 32px 8px; max-width: 1180px; margin: 0 auto; }
+  h1 { font-size: 22px; margin: 0 0 4px; letter-spacing: -.01em; }
+  header p { margin: 0; color: var(--muted); }
+  main { max-width: 1180px; margin: 0 auto; padding: 16px 32px 60px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 20px; margin-bottom: 18px; }
+  .tabs { display: flex; gap: 6px; margin: 18px 0 14px; }
+  .tab { padding: 7px 14px; border-radius: 7px; border: 1px solid var(--line); background: #fff; cursor: pointer; font-weight: 500; }
+  .tab.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+  textarea { width: 100%; min-height: 140px; border: 1px solid var(--line); border-radius: 8px; padding: 12px;
+             font: 13px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; resize: vertical; }
+  textarea:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+  .row { display: flex; gap: 10px; align-items: center; margin-top: 12px; flex-wrap: wrap; }
+  button.primary { background: var(--accent); color: #fff; border: 0; border-radius: 8px; padding: 10px 18px;
+                   font-weight: 600; cursor: pointer; font-size: 14px; }
+  button.primary:disabled { opacity: .55; cursor: wait; }
+  button.ghost { background: none; border: 1px solid var(--line); border-radius: 8px; padding: 9px 14px; cursor: pointer; }
+  .hint { color: var(--muted); font-size: 13px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 18px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+  .stat .v { font-size: 26px; font-weight: 650; font-variant-numeric: tabular-nums; }
+  .stat .l { color: var(--muted); font-size: 13px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th { text-align: left; color: var(--muted); font-weight: 500; font-size: 12px; text-transform: uppercase;
+       letter-spacing: .04em; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+  td { padding: 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  tr.main:hover td { background: #fafaf8; }
+  td.url a { color: var(--accent); word-break: break-all; text-decoration: none; font-weight: 500; }
+  td.url a:hover { text-decoration: underline; }
+  .co { font-weight: 600; }
+  .sub { color: var(--muted); font-size: 12.5px; word-break: break-all; }
+  .chip { display: inline-block; padding: 2px 8px; border-radius: 999px; background: var(--chip); font-size: 12px; font-weight: 500; }
+  .conf-high { color: var(--ok); } .conf-medium { color: var(--warn); } .conf-low { color: var(--warn); } .conf-none { color: var(--bad); }
+  .status { font-weight: 600; white-space: nowrap; }
+  .spinner { display: inline-block; width: 12px; height: 12px; border: 2px solid var(--line); border-top-color: var(--accent);
+             border-radius: 50%; animation: spin .8s linear infinite; vertical-align: -2px; margin-right: 6px; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  details summary { cursor: pointer; color: var(--muted); font-size: 12.5px; }
+  pre.trace { white-space: pre-wrap; font: 12px/1.55 ui-monospace, Menlo, monospace; background: #f3f3f0;
+              padding: 10px 12px; border-radius: 7px; margin: 6px 0 0; max-height: 320px; overflow: auto; }
+  .pipeline { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 6px; }
+  .step { font-size: 12.5px; padding: 5px 10px; border-radius: 6px; background: #f3f3f0; color: #3b3f46; }
+  .hidden { display: none; }
+  .table-wrap { overflow-x: auto; }
+  @media (max-width: 980px) {
+    td.url a { word-break: break-word; }
+    th:nth-child(1), td:nth-child(1) { display: none; }
+  }
+  @media (max-width: 760px) {
+    body { font-size: 14px; }
+    header { padding: 20px 16px 4px; }
+    main { padding: 8px 16px 40px; }
+    h1 { font-size: 20px; }
+    .card { padding: 14px; border-radius: 9px; }
+    .stats { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .stat { padding: 12px; } .stat .v { font-size: 22px; }
+    .pipeline .step { font-size: 12px; padding: 4px 8px; }
+    .row { gap: 8px; } .row button { flex: 1 1 auto; } .hint { width: 100%; }
+    textarea { min-height: 110px; font-size: 12.5px; }
+    /* results table -> stacked cards */
+    table, tbody, tr, td { display: block; width: 100%; }
+    thead { display: none; }
+    tr.main { border: 1px solid var(--line); border-radius: 9px; padding: 10px 12px; margin-bottom: 10px; background: #fff; }
+    tr.main td { border: 0; padding: 4px 0; }
+    tr.main td:nth-child(1) { display: none; }
+    tr.main td[data-label]::before { content: attr(data-label); display: block; font-size: 11px; text-transform: uppercase;
+                                     letter-spacing: .05em; color: var(--muted); margin-bottom: 2px; }
+    tr.main td.status-cell { position: absolute; right: 12px; top: 10px; width: auto; }
+    tr.main { position: relative; }
+    pre.trace { max-height: 240px; font-size: 11px; }
+  }
+  @media (max-width: 420px) { .stats { grid-template-columns: 1fr 1fr; } .stat .l { font-size: 12px; } .tabs .tab { flex: 1; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Job Source Agent</h1>
+  <p>Paste LinkedIn job posting URLs. The agent finds the company, its website, and the page that lists all of the company's open jobs.</p>
+  <div class="pipeline">
+    <span class="step">1 · LinkedIn → company + website</span>
+    <span class="step">2 · crawl site → careers page</span>
+    <span class="step">3 · detect ATS / job list (HTML, iframes, network calls)</span>
+    <span class="step">4 · verify open jobs via ATS API</span>
+  </div>
+</header>
+<main>
+  <div class="tabs">
+    <button class="tab active" data-tab="run">Run</button>
+    <button class="tab" data-tab="bench">Benchmark report</button>
+  </div>
+
+  <section id="tab-run">
+    <div class="card">
+      <textarea id="urls" spellcheck="false" placeholder="One LinkedIn job URL per line (up to 10)">https://www.linkedin.com/jobs/view/4427787182/</textarea>
+      <div class="row">
+        <button class="primary" id="go">Find job list pages</button>
+        <button class="ghost" id="clear">Clear</button>
+        <span class="hint" id="note">Each URL takes about 5–60 s. Results appear as soon as each one finishes.</span>
+      </div>
+    </div>
+    <div class="stats hidden" id="stats">
+      <div class="stat"><div class="v" id="s-rate">–</div><div class="l">Success rate</div></div>
+      <div class="stat"><div class="v" id="s-done">0/0</div><div class="l">Completed</div></div>
+      <div class="stat"><div class="v" id="s-high">0</div><div class="l">Verified ATS boards</div></div>
+      <div class="stat"><div class="v" id="s-time">–</div><div class="l">Avg seconds / URL</div></div>
+    </div>
+    <div class="card hidden" id="results-card">
+      <div class="table-wrap"><table>
+        <thead><tr><th>#</th><th>Company</th><th>Job list page</th><th>Source</th><th>Status</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table></div>
+    </div>
+  </section>
+
+  <section id="tab-bench" class="hidden">
+    <div class="stats" id="b-stats"></div>
+    <div class="card"><div class="hint" id="b-meta"></div>
+      <table><thead><tr><th>#</th><th>Company</th><th>Job list page</th><th>Source</th><th>Status</th></tr></thead>
+      <tbody id="b-rows"></tbody></table>
+    </div>
+  </section>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let results = [];
+
+document.querySelectorAll(".tab").forEach(t => t.onclick = () => {
+  document.querySelectorAll(".tab").forEach(x => x.classList.toggle("active", x === t));
+  $("tab-run").classList.toggle("hidden", t.dataset.tab !== "run");
+  $("tab-bench").classList.toggle("hidden", t.dataset.tab !== "bench");
+  if (t.dataset.tab === "bench") loadBench();
+});
+$("clear").onclick = () => { $("urls").value = ""; $("urls").focus(); };
+
+function rowHtml(i, r, input) {
+  if (!r) return `<tr class="main"><td>${i + 1}</td><td data-label="Input"><div class="sub">${esc(input)}</div></td>
+    <td colspan="2"><span class="spinner"></span><span class="hint">Working…</span></td><td></td></tr>`;
+  const link = r.job_list_url ? `<a href="${esc(r.job_list_url)}" target="_blank" rel="noopener">${esc(r.job_list_url)}</a>`
+                              : `<span class="conf-none">${esc(r.error || "not found")}</span>`;
+  const jobs = r.jobs_found != null && r.ats !== "own-site" ? ` · ${r.jobs_found} open jobs` : "";
+  const status = r.ok ? `<span class="status conf-${r.confidence}">✓ ${r.confidence}</span>` : `<span class="status conf-none">✗ failed</span>`;
+  return `<tr class="main"><td>${i + 1}</td>
+    <td data-label="Company"><div class="co">${esc(r.company_name || "?")}</div>
+        <div class="sub">${r.company_website ? esc(r.company_website) : "no website on LinkedIn"}</div>
+        <div class="sub"><a href="${esc(r.input)}" target="_blank" rel="noopener" style="color:inherit">${esc(r.job_title || r.input)}</a></div></td>
+    <td class="url" data-label="Job list page">${link}
+        <details><summary>agent trace (${r.elapsed_s}s)</summary><pre class="trace">${esc(r.trace.join("\n"))}</pre></details></td>
+    <td data-label="Source"><span class="chip">${esc(r.ats || "–")}</span><div class="sub">${esc(r.method || "")}${jobs}</div></td>
+    <td class="status-cell">${status}</td></tr>`;
+}
+
+function stats(list, prefix) {
+  const done = list.filter(Boolean);
+  const ok = done.filter(r => r.ok).length;
+  const high = done.filter(r => r.confidence === "high").length;
+  const avg = done.length ? (done.reduce((a, r) => a + r.elapsed_s, 0) / done.length).toFixed(1) : "–";
+  return { rate: done.length ? Math.round(100 * ok / done.length) + "%" : "–", done: `${done.length}/${list.length}`, high, avg, ok };
+}
+
+function render(inputs) {
+  $("rows").innerHTML = inputs.map((u, i) => rowHtml(i, results[i], u)).join("");
+  const s = stats(results);
+  $("s-rate").textContent = s.rate; $("s-done").textContent = s.done;
+  $("s-high").textContent = s.high; $("s-time").textContent = s.avg;
+}
+
+$("go").onclick = async () => {
+  const inputs = $("urls").value.split(/\s+/).map(s => s.trim()).filter(Boolean).slice(0, 10);
+  if (!inputs.length) return;
+  results = new Array(inputs.length).fill(null);
+  $("stats").classList.remove("hidden"); $("results-card").classList.remove("hidden");
+  $("go").disabled = true; render(inputs);
+  try {
+    const resp = await fetch("/api/batch", { method: "POST", headers: { "Content-Type": "application/json" },
+                                             body: JSON.stringify({ urls: inputs }) });
+    if (!resp.ok) throw new Error(await resp.text());
+    const reader = resp.body.getReader(); const dec = new TextDecoder(); let buf = "";
+    while (true) {
+      const { value, done } = await reader.read(); if (done) break;
+      buf += dec.decode(value, { stream: true });
+      let k;
+      while ((k = buf.indexOf("\n\n")) >= 0) {
+        const chunk = buf.slice(0, k); buf = buf.slice(k + 2);
+        if (chunk.startsWith("data: ")) {
+          const d = JSON.parse(chunk.slice(6));
+          if (d.index !== undefined) { results[d.index] = d; render(inputs); }
+        }
+      }
+    }
+  } catch (e) { $("note").textContent = "Error: " + e.message; }
+  $("go").disabled = false;
+};
+
+async function loadBench() {
+  const r = await fetch("/api/benchmark/latest");
+  if (!r.ok) { $("b-meta").textContent = "No benchmark has been run yet."; return; }
+  const d = await r.json(); const list = d.results; const s = stats(list);
+  const graded = list.some(x => "manual_verified" in x);
+  const ver = list.filter(x => x.manual_verified).length;
+  $("b-stats").innerHTML = (graded
+    ? `<div class="stat"><div class="v">${ver}/${list.length}</div><div class="l">Verified job-list pages (${Math.round(100 * ver / list.length)}%, checked by hand)</div></div>`
+    : "") + `
+    <div class="stat"><div class="v">${s.ok}/${list.length}</div><div class="l">Agent-reported success (${s.rate})</div></div>
+    <div class="stat"><div class="v">${s.high}</div><div class="l">ATS boards verified via API</div></div>
+    <div class="stat"><div class="v">${s.avg}</div><div class="l">Avg seconds / URL</div></div>`;
+  $("b-meta").textContent = d.meta.sample + (d.meta.note ? " · " + d.meta.note : "");
+  $("b-rows").innerHTML = list.map((x, i) => {
+    let row = rowHtml(i, x, x.input);
+    if (graded) row = row.replace(/<td class="status-cell">(<span class="status[^]*?)<\/td><\/tr>$/,
+      `<td class="status-cell">$1<div class="sub">${x.manual_verified ? "✅ verified" : "❌ " + esc(x.manual_note)}</div></td></tr>`);
+    return row;
+  }).join("");
+}
+</script>
+</body>
+</html>

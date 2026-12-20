@@ -1,0 +1,7 @@
+input,company_name,company_website,job_list_url,ats,method,confidence,jobs_found,ok,error,elapsed_s
+https://www.linkedin.com/jobs/view/4455904267/,Amazon Web Services (AWS),http://aws.amazon.com,https://aws.amazon.com/careers/,own-site,own-site-listing,medium,12,True,,37.6
+https://www.linkedin.com/jobs/view/4492246496/,Amazon,https://www.aboutamazon.eu,https://www.aboutamazon.eu/impact/economic-growth/job-creation,,careers-page,low,,True,,24.3
+https://www.linkedin.com/jobs/view/4491420812/,Alza,http://www.alzapc.com,https://alzapc.com/hr-hiring-cost-calculator,,careers-page,low,,True,,20.9
+https://www.linkedin.com/jobs/view/4495719136/,Marvell Technology,http://www.marvell.com,https://marvell.wd1.myworkdayjobs.com/MarvellCareers,workday,crawl,high,,True,,38.2
+https://www.linkedin.com/jobs/view/4466932427/,EY,http://www.ey.com,https://careers.ey.com/ey/search/,own-site,own-site-listing,medium,80,True,,38.0
+https://www.linkedin.com/jobs/view/4427787182/,Harvey,http://www.harvey.ai,https://jobs.ashbyhq.com/harvey,ashby,crawl,high,341,True,,14.7

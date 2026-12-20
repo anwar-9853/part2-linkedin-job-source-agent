@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "sample": "fixed list results/_dev_retest.txt",
+    "seed": 9171,
+    "wall_s": 77
+  },
+  "results": [
+    {
+      "input": "https://www.linkedin.com/jobs/view/4461697844/",
+      "ok": true,
+      "job_list_url": "https://careers.epam.com/en/jobs",
+      "career_page_url": "https://careers.epam.com/en/jobs?utm_medium=internal&utm_campaign=ta&utm_source=www.epam.com&utm_term=start-your-search-here&utm_content=job-search",
+      "ats": "own-site",
+      "method": "own-site-listing",
+      "confidence": "medium",
+      "jobs_found": 36,
+      "company_name": "EPAM Systems",
+      "company_website": "http://www.epam.com",
+      "company_linkedin": "https://www.linkedin.com/company/epam-systems",
+      "job_title": "Senior Business Analyst in Life Science domain",
+      "error": null,
+      "elapsed_s": 69.7,
+      "fallback_url": "https://careers.epam.com/en/jobs?utm_medium=internal&utm_campaign=ta&utm_source=www.epam.com&utm_term=start-your-search-here&utm_content=job-search",
+      "trace": [
+        "[1 LinkedIn] company='EPAM Systems' slug='epam-systems' website='http://www.epam.com' title='Senior Business Analyst in Life Science domain'",
+        "[3 Crawl] start http://www.epam.com",
+        "  GET http://www.epam.com failed",
+        "  GET https://www.epam.com/ failed",
+        "  GET http://www.epam.com/ failed",
+        "  GET https://epam.com/ failed",
+        "  homepage fetch failed; trying render",
+        "  RENDER https://www.epam.com/ links=709 ats=- joblinks=4 roles=2",
+        "  RENDER https://careers.epam.com/en/jobs?utm_medium=internal&utm_campaign=ta&utm_source=www.epam.com&utm_term=start-your-search-here&utm_content=job-search links=45 ats=- joblinks=11 roles=9",
+        "  RENDER https://careers.epam.com/en/jobs links=45 ats=- joblinks=11 roles=9",
+        "  RENDER https://careers.epam.com/en/jobs?page=0&utm_source=www.epam.com&utm_medium=internal&utm_content=job-search&utm_term=start-your-search-here&utm_campaign=ta links=45 ats=- joblinks=11 roles=9",
+        "  RENDER https://careers.epam.com/en/jobs?utm_source=www.epam.com&utm_medium=internal&utm_content=job-search&utm_term=start-your-search-here&utm_campaign=ta links=45 ats=- joblinks=11 roles=9",
+        "  GET https://careers.epam.com/en/jobs?page=2&utm_source=www.epam.com&utm_medium=internal&utm_content=job-search&utm_term=start-your-search-here&utm_campaign=ta failed",
+        "  GET https://careers.epam.com/en/jobs?page=3&utm_source=www.epam.com&utm_medium=internal&utm_content=job-search&utm_term=start-your-search-here&utm_campaign=ta failed",
+        "  GET https://careers.epam.com/en/jobs?page=4&utm_source=www.epam.com&utm_medium=internal&utm_content=job-search&utm_term=start-your-search-here&utm_campaign=ta failed",
+        "  GET https://careers.epam.com/en/jobs?page=382&utm_source=www.epam.com&utm_medium=internal&utm_content=job-search&utm_term=start-your-search-here&utm_campaign=ta failed",
+        "  GET https://careers.epam.com/en/jobs?page=0 failed",
+        "  GET https://careers.epam.com/en/jobs?page=2 failed",
+        "[4 Detect] own-domain listing page https://careers.epam.com/en/jobs (score 36)"
+      ]
+    },
+    {
+      "input": "https://www.linkedin.com/jobs/view/4309206886/",
+      "ok": true,
+      "job_list_url": "https://www.databricks.com/company/careers/open-positions",
+      "career_page_url": "https://www.databricks.com/company/careers/open-positions",
+      "ats": "own-site",
+      "method": "own-site-listing",
+      "confidence": "medium",
+      "jobs_found": 1973,
+      "company_name": "Databricks",
+      "company_website": "https://databricks.com",
+      "company_linkedin": "https://www.linkedin.com/company/databricks",
+      "job_title": "Sr. Product Manager, Compute Platform",
+      "error": null,
+      "elapsed_s": 42.3,
+      "fallback_url": "https://www.databricks.com/company/careers/open-positions",
+      "trace": [
+        "[1 LinkedIn] company='Databricks' slug='databricks' website='https://databricks.com' title='Sr. Product Manager, Compute Platform'",
+        "[3 Crawl] start https://databricks.com",
+        "  GET https://www.databricks.com/ links=264 ats=- joblinks=0 roles=2",
+        "  GET https://www.databricks.com/company/careers/open-positions links=1036 ats=- joblinks=725 roles=518",
+        "  strong job list found; stopping crawl",
+        "[4 Detect] own-domain listing page https://www.databricks.com/company/careers/open-positions (score 1973)"
+      ]
+    },
+    {
+      "input": "https://www.linkedin.com/jobs/view/4499899439/",
+      "ok": true,
+      "job_list_url": "https://ironmountain.jobs/",
+      "career_page_url": "https://ironmountain.jobs/job-category/data-center-jobs/jobs/",
+      "ats": "own-site",
+      "method": "own-site-listing",
+      "confidence": "medium",
+      "jobs_found": 36,
+      "company_name": "Iron Mountain",
+      "company_website": "http://www.ironmountain.com",
+      "company_linkedin": "https://www.linkedin.com/company/iron-mountain",
+      "job_title": "Imaging Operations Manager",
+      "error": null,
+      "elapsed_s": 43.8,
+      "fallback_url": "https://ironmountain.jobs/",
+      "trace": [
+        "[1 LinkedIn] company='Iron Mountain' slug='iron-mountain' website='http://www.ironmountain.com' title='Imaging Operations Manager'",
+        "[3 Crawl] start http://www.ironmountain.com",
+        "  GET https://www.ironmountain.com/ links=494 ats=- joblinks=0 roles=2",
+        "  GET https://ironmountain.jobs/job-category/data-center-jobs/jobs/ links=53 ats=- joblinks=0 roles=0",
+        "  GET https://ironmountain.jobs/ links=76 ats=- joblinks=18 roles=0",
+        "  strong job list found; stopping crawl",
+        "[4 Detect] own-domain listing page https://ironmountain.jobs/ (score 36)"
+      ]
+    },
+    {
+      "input": "https://www.linkedin.com/jobs/view/4487307557/",
+      "ok": true,
+      "job_list_url": "https://babelgroup.wd103.myworkdayjobs.com/REC_External_Career_Site",
+      "career_page_url": null,
+      "ats": "workday",
+      "method": "crawl",
+      "confidence": "high",
+      "jobs_found": null,
+      "company_name": "Babel",
+      "company_website": "https://www.babelgroup.com/",
+      "company_linkedin": "https://es.linkedin.com/company/babel",
+      "job_title": "Business Analyst",
+      "error": null,
+      "elapsed_s": 9.1,
+      "fallback_url": null,
+      "trace": [
+        "[1 LinkedIn] company='Babel' slug='babel' website='https://www.babelgroup.com/' title='Business Analyst'",
+        "[3 Crawl] start https://www.babelgroup.com/",
+        "  GET https://babelgroup.com/ links=184 ats={'workday:babelgroup': 8} joblinks=0 roles=0",
+        "[8 Verify] workday:babelgroup -> https://babelgroup.wd103.myworkdayjobs.com/REC_External_Career_Site jobs=None ok=True"
+      ]
+    }
+  ]
+}

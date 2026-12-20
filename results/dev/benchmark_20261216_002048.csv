@@ -1,0 +1,5 @@
+input,company_name,company_website,job_list_url,ats,method,confidence,jobs_found,ok,error,elapsed_s
+https://www.linkedin.com/jobs/view/4461697844/,EPAM Systems,http://www.epam.com,https://careers.epam.com/en/jobs,own-site,own-site-listing,medium,36,True,,69.7
+https://www.linkedin.com/jobs/view/4309206886/,Databricks,https://databricks.com,https://www.databricks.com/company/careers/open-positions,own-site,own-site-listing,medium,1973,True,,42.3
+https://www.linkedin.com/jobs/view/4499899439/,Iron Mountain,http://www.ironmountain.com,https://ironmountain.jobs/,own-site,own-site-listing,medium,36,True,,43.8
+https://www.linkedin.com/jobs/view/4487307557/,Babel,https://www.babelgroup.com/,https://babelgroup.wd103.myworkdayjobs.com/REC_External_Career_Site,workday,crawl,high,,True,,9.1

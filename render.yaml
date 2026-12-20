@@ -1,0 +1,15 @@
+# One-click deploy on Render: New > Blueprint > point at this repo.
+services:
+  - type: web
+    name: jobnova-job-source-agent
+    runtime: docker
+    rootDir: part2-job-source-agent
+    plan: standard          # Chromium needs >= 2 GB RAM
+    healthCheckPath: /healthz
+    envVars:
+      - key: CONCURRENCY
+        value: "4"
+      - key: GPT6_ASTRA   # optional: enables the GPT-6 Astra navigator fallback
+        sync: false
+      - key: LLM_BASE_URL   # OpenAI-compatible gateway serving gpt-6-astra
+        sync: false

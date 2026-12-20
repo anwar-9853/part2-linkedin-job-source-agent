@@ -1,0 +1,11 @@
+input,company_name,company_website,job_list_url,ats,method,confidence,jobs_found,ok,error,elapsed_s
+https://www.linkedin.com/jobs/view/4496803873/,N-able,http://www.n-able.com,https://careers.n-able.com/jobs,own-site,own-site-listing,medium,35,True,,53.9
+https://www.linkedin.com/jobs/view/4499262802/,IFS,https://www.ifs.com/,https://jobs.smartrecruiters.com/IFS1,smartrecruiters,crawl,high,240,True,,7.8
+https://www.linkedin.com/jobs/view/4503431126/,Stanford University,https://www.stanford.edu/,https://job-boards.greenhouse.io/range,greenhouse,crawl,high,22,True,,15.8
+https://www.linkedin.com/jobs/view/4502133457/,J&T,http://www.j-trec.com,,,,none,,False,No careers page found,37.1
+https://www.linkedin.com/jobs/view/4500087027/,Flextron Circuit Assembly,https://www.flextronassembly.com/,https://flextronassembly.com/careers/,,careers-page,low,,True,,72.2
+https://www.linkedin.com/jobs/view/4463343326/,VIA,http://www.solvewithvia.com,https://job-boards.greenhouse.io/via99,greenhouse,crawl,high,14,True,,62.7
+https://www.linkedin.com/jobs/view/4430868278/,SlashMobility,http://www.slashmobility.com,,,,none,,False,No careers page found,29.7
+https://www.linkedin.com/jobs/view/4500533044/,Epsilon,https://www.epsilon.com,https://www.epsilon.com/us/careers,,careers-page,low,,True,,85.4
+https://www.linkedin.com/jobs/view/4480629221/,DRA Global,http://www.draglobal.com,https://www.draglobal.com/careers/,own-site,own-site-listing,medium,12,True,,32.5
+https://www.linkedin.com/jobs/view/4489867369/,Contentful,https://www.contentful.com/,https://job-boards.greenhouse.io/contentful,greenhouse,crawl,high,45,True,,5.7
